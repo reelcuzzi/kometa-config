@@ -1,0 +1,63 @@
+#################################################
+#                MDQ Collections                #
+#################################################
+templates:
+  MDQ Template lucasdemec:
+    sort_title: '*MDQ <<edition>> <<year>>'
+    smart_label: audience_rating.desc
+    summary: '<<edition>>º Mar del Plata Film Festival - <<year>>'
+    sync_mode: sync
+    letterboxd_list: https://letterboxd.com/lucasdemec/list/<<edition>>-mar-del-plata-film-fest-<<year>>/
+    item_label: MDQ
+    url_poster: https://proyectorfantasma.com.ar/wp-content/uploads/2015/06/mar-del-plata-festival.jpg
+  MDQ Template juan_mar:
+    sort_title: '*MDQ <<edition>> <<year>>'
+    smart_label: audience_rating.desc
+    summary: '<<edition>>º Mar del Plata Film Festival - <<year>>'
+    sync_mode: sync
+    letterboxd_list: https://letterboxd.com/juan_mar/list/<<edition>>-mar-del-plata-film-fest/
+    item_label: MDQ
+    url_poster: https://proyectorfantasma.com.ar/wp-content/uploads/2015/06/mar-del-plata-festival.jpg
+  MDQ Template lucia:
+    sort_title: '*MDQ <<edition>> <<year>>'
+    smart_label: audience_rating.desc
+    summary: '<<edition>>º Mar del Plata Film Festival - <<year>>'
+    sync_mode: sync
+    letterboxd_list: https://letterboxd.com/luciareyy/list/<<edition>>-mar-del-plata-film-fest/
+    item_label: MDQ
+    url_poster: https://proyectorfantasma.com.ar/wp-content/uploads/2015/06/mar-del-plata-festival.jpg
+  MDQ Template jaime1:
+    sort_title: '*MDQ <<edition>> <<year>>'
+    smart_label: audience_rating.desc
+    summary: '<<edition>>º Mar del Plata Film Festival - <<year>>'
+    sync_mode: sync
+    letterboxd_list: https://letterboxd.com/jaimegrijalba/list/mar-del-plata-festival-<<year>>/
+    item_label: MDQ
+    url_poster: https://proyectorfantasma.com.ar/wp-content/uploads/2015/06/mar-del-plata-festival.jpg
+  MDQ Template jaime2:
+    sort_title: '*MDQ <<edition>> <<year>>'
+    smart_label: audience_rating.desc
+    summary: '<<edition>>º Mar del Plata Film Festival - <<year>>'
+    sync_mode: sync
+    letterboxd_list: https://letterboxd.com/jaimegrijalba/list/mar-del-plata-film-festival-<<year>>/
+    item_label: MDQ
+    url_poster: https://proyectorfantasma.com.ar/wp-content/uploads/2015/06/mar-del-plata-festival.jpg
+collections:
+  MDQ 2024:
+    template: { name: MDQ Template lucasdemec, edition: 39, year: 2024 }
+  MDQ 2023:
+    template: { name: MDQ Template juan_mar, edition: 38, year: 2023 }
+  MDQ 2022:
+    template: { name: MDQ Template lucia, edition: 37, year: 2022 }
+  MDQ 2021:
+    template: { name: MDQ Template lucia, edition: 36, year: 2021 }
+  MDQ 2020:
+    template: { name: MDQ Template lucia, edition: 35, year: 2020 }
+  MDQ 2019:
+    template: { name: MDQ Template jaime1, edition: 34, year: 2019 }
+  MDQ 2018:
+    template: { name: MDQ Template jaime2, edition: 33, year: 2018 }
+  MDQ 2017:
+    template: { name: MDQ Template jaime2, edition: 32, year: 2017 }
+
+

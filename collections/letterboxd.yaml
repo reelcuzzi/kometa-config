@@ -1,0 +1,17 @@
+############################################
+#          Letterboxd Collections          #
+############################################
+collections:
+  'Scott Sumner - Underrated movies':
+    letterboxd_list: https://letterboxd.com/ianwhalen/list/scott-sumner-underrated-movies/
+    collection_order: custom
+    sync_mode: sync
+    radarr_add_missing: true
+    url_poster: https://substackcdn.com/image/fetch/w_88,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda6d89aa-1986-4099-8d80-59178993de77_650x650.png
+  Pixar:
+    letterboxd_list: https://letterboxd.com/crew/list/pixar-shorts-ranked/
+    collection_order: custom
+    sync_mode: sync
+    radarr_add_missing: true
+    url_poster: https://avatars.mds.yandex.net/i?id=df0dbba21a8000ef019029cbc3187960_l-4580368-images-thumbs&n=13
+

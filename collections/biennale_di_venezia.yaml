@@ -1,0 +1,11 @@
+#####################################################
+#          Biennale di Venezia Collections          #
+#####################################################
+collections:
+  Biennale di Venezia 2023:
+    letterboxd_list: https://letterboxd.com/fred24/list/la-biennale-di-venezia-2023/
+    collection_order: custom
+    sync_mode: sync
+    radarr_add_missing: true
+    file_poster: /config/assets/biennale_di_venezia.png
+

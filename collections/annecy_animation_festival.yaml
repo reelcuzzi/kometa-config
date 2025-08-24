@@ -1,0 +1,10 @@
+################################################
+#          Annecy Animation Festival           #
+################################################
+collections:
+  Annecy Animation Festival 2024:
+    letterboxd_list: https://letterboxd.com/sekinah/list/annecy-animation-festival-2024/
+    collection_order: custom
+    sync_mode: sync
+    radarr_add_missing: true
+    file_poster: /config/assets/annecy_animation_festival.png

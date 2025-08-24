@@ -1,0 +1,9 @@
+libraries:
+  Movies:
+    collection_files:
+    - file: config/collections/annecy_animation_festival.yaml
+    - file: config/collections/biennale_di_venezia.yaml
+    - file: config/collections/mdq.yaml
+    - file: config/collections/letterboxd.yaml
+    - file: https://raw.githubusercontent.com/Kometa-Team/Community-Configs/refs/heads/master/space-chef/scripts/collections/masterclass_collections.yml
+
